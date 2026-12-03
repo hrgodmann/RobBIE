@@ -1,0 +1,42 @@
+Package: RobBIE
+Type: Package
+Title: Robust Bayesian Intervention Effect Analysis
+Version: 0.0.0.9003
+Authors@R: c(
+    person("Henrik", "Godmann", email = "hrgodmann@gmail.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0003-6410-4765"))
+    )
+Description: Tests the endpoint effect of an intervention in a regularly spaced
+    single time series. Four models combine a sustained power-curve effect and
+    a transient pulse with stationary autoregressive and observation noise.
+    Bridge sampling of Stan fits gives an endpoint inclusion Bayes factor for
+    a two-sided or directional alternative. A legacy power-curve comparison
+    with an information-scaled prior is also available.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0)
+Imports:
+    bridgesampling (>= 1.1.0),
+    ggplot2,
+    methods,
+    posterior (>= 1.4.0),
+    Rcpp (>= 0.12.0),
+    RcppParallel (>= 5.0.1),
+    rstan (>= 2.26.0),
+    rstantools (>= 2.6.0),
+    stats
+Suggests:
+    testthat (>= 3.0.0)
+LinkingTo:
+    BH (>= 1.66.0),
+    Rcpp (>= 0.12.0),
+    RcppEigen (>= 0.3.3.3.0),
+    RcppParallel (>= 5.0.1),
+    rstan (>= 2.26.0),
+    StanHeaders (>= 2.26.0)
+SystemRequirements: GNU make
+Biarch: true
+Config/testthat/edition: 3

@@ -1,0 +1,9 @@
+^\.git$
+^\.gitignore$
+^tempAI$
+^\.DS_Store$
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.vscode$
+^README\.md$
+^\.claude$

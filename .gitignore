@@ -1,0 +1,22 @@
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+*.tar.gz
+*.Rcheck/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.codex/
+.claude/
+
+# Compiled artifacts
+src/*.o
+src/*.so
+src/*.dll
+
+# Local exploratory work (kept on disk, not versioned)
+/tempAI/
