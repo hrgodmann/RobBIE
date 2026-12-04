@@ -9,8 +9,9 @@ Authors@R: c(
 Description: Tests the endpoint effect of an intervention in a regularly spaced
     single time series. Four models combine a sustained power-curve effect and
     a transient pulse with stationary autoregressive and observation noise.
-    Bridge sampling of Stan fits gives an endpoint inclusion Bayes factor for
-    a two-sided or directional alternative. A legacy power-curve comparison
+    Bridge sampling of 'Stan' fits following Gronau, Singmann and Wagenmakers
+    (2020) <doi:10.18637/jss.v092.i10> gives an endpoint inclusion Bayes
+    factor for a two-sided or directional alternative. A legacy power-curve comparison
     with an information-scaled prior is also available.
 License: GPL (>= 3)
 Encoding: UTF-8

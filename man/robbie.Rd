@@ -76,8 +76,8 @@ trajectories. The Bayes factor uses the weighted marginal likelihood of each
 group. The two endpoint hypotheses receive equal prior probabilities.
 }
 \details{
-At relative post-intervention time x, the effect is A\emph{z + B}4\emph{z}(1-z),
-where z = x^(log(0.5)/log(u)). A is the effect at the last observation, B is
+At relative post-intervention time x, the effect is \code{A * z + B * 4 * z * (1 - z)},
+where \code{z = x^(log(0.5) / log(u))}. A is the effect at the last observation, B is
 the signed pulse amplitude, and u is the half-time of the power component
 and the peak time of the pulse component. A and B are zero in components
 where they are absent. A positive or negative test constrains A only.
@@ -87,7 +87,7 @@ by its pre-intervention standard deviation for fitting. Priors refer to the
 fitting scale. Reported dimensional estimates and curves use the data units.
 }
 \examples{
-\dontrun{
+\donttest{
 set.seed(1)
 y <- as.numeric(arima.sim(list(ar = .5), 100)) + c(rep(0, 50), 1:50 / 25)
 fit <- robbie(y, intervention = 50, seed = 1)
